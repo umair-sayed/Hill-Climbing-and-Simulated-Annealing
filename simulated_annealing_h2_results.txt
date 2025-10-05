@@ -1,0 +1,46 @@
+SIMULATED ANNEALING RESULTS
+==================================================
+STATUS: SUCCESS
+Start State:
+1 2 3
+4 0 6
+7 5 8
+Goal State:
+1 2 3
+4 5 6
+7 8 0
+Heuristic: h2_manhattan_distance
+Total states explored: 5
+Optimal path length: 5
+Optimal path cost: 0
+Execution time: 0.0000 seconds
+Initial temperature: 1000
+Final temperature: 814.5062
+Cooling function: exponential
+
+Optimal Path:
+Step 0: START
+1 2 3
+4 0 6
+7 5 8
+
+Step 1: DOWN
+1 2 3
+4 5 6
+7 0 8
+
+Step 2: LEFT
+1 2 3
+4 5 6
+0 7 8
+
+Step 3: RIGHT
+1 2 3
+4 5 6
+7 0 8
+
+Step 4: RIGHT
+1 2 3
+4 5 6
+7 8 0
+
